@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-tui-mouse
 
 Shared Ratatui mouse interaction engine for BiteFoundry TUI applications (`teams`, `outlook`, `atlassian`, `obsidian`, `onenote`, `sharepoint`, `notion`).
